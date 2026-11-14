@@ -6,15 +6,16 @@
   "experiments": null,
   "git_remote": {
     "repo_url": "s3://vida-prod-gitrepo/webdev-git/96599177/JqwAwUnbRJPvfQwDrcMJaa",
-    "access_key_id": "ASIAZV3A2ECZD33UCJ4M",
-    "secret_access_key": "+0LwgP5xYqZ2nIEobAYON3hI3aJSqvM5d1X4925l",
-    "session_token": "IQoJb3JpZ2luX2VjEDEaCXVzLWVhc3QtMSJHMEUCIDMUB5/0+IykjscqjIlmOnqBBQgSF4o5UwH42C85vDNBAiEAlRjS14GUWT5oY2CYxOYKJmpSwRpbgTvHR8GeMYGt6Nsq6wMI+f//////////ARAEGgw2NjUzODYwOTg4NjYiDFfhKU8x9Q5uSGvfzSq/Az55YvY8oOm2v+4g11NkvObl51WLYbrm5wAFH5/+CJhRHipwUYEdsZ6p7nhIgqa3Fj14rzBzolA4zx2foO7Frlye3ai+VNe+aG1NJyZqrdZghYUHOvdbnV2uHVPt3pOb63+L1ZT1pEslaFSeCIk7A11AKbvMDNEu0SPNzilkNH49z9rXpDpzFRGdXP44oskAREjlkkGABl/Tj6OWblHnjqElnWZu0n6pVfaT6TU+ZzB6OeDa7uMuI78FUAQUoyVDr4JhsxPz1vyAAp9hanCzfsVINhQOLAblWL2VGt/S2pjOianj4cb3BGW7X6H8h610NLI3Ky0SfYw/oyKHpjH4eI28gGm9xKNtj5p5WfCsRPxL/YbCwhOiZHetb4EuwPhfg8EO6sqGq2/vz2aqEQLEBYdBHsJzPOBcS3ompUwZUgmEz4/i59L7WdRwfxoMHF+V2+nAhnbldyRXZucjl/q5G+Vfx9u0vfP/4VX0HTNOjIAuXYbux4pGYjeDQjy4WFOnW07z/KjcplM2EUJJPWrv0GGcCo7IW/NSvthzFV2Xa2m8aHIbOnEX5yM4yAimZnCBKi2dOmMCyF6uqLkdHvnxIzCwh6TVBjqdAdd0sqPetHR94HQLb4QjfikPrm/lazjoGteYlFkb/OBITEXISYuWTp0CIpva/Iw0IPjsmS3cEdnLf9USGtFGjp6rGQ7k6BYa89znPm0bfGz1LPzLENAtykbNUL6mwuRqrVgNvlBJ0NsNmhXchyaUNwOM+kqyLWkU8KDf7Hgc/NoihFYSE6I/vzw2Ngbvy7XNEAAdsrM4eQtZCrtsOeA=",
-    "expiration": "2026-09-15T20:37:04.000Z",
+    "access_key_id": "ASIAZV3A2ECZLNTRXABL",
+    "secret_access_key": "JeCg7KJ5lAN0/kl/rq+PaViQeosAZClmPj20Q82t",
+    "session_token": "IQoJb3JpZ2luX2VjENz//////////wEaCXVzLWVhc3QtMSJHMEUCIQDuLr26EnHrf3lAX3HFwL6Fvz/fkHC4ILskg50sTvGqrAIgBLjrEcCNPgbKQ/xhA189Wi0SGKvqgZrayftOzv7HvmEq6wMIpP//////////ARAEGgw2NjUzODYwOTg4NjYiDCVD+pQzEJ+V5dEEhCq/A1uir4zvQy4d5PrNTRPJxBVgZd/IXm2G1Bdr5RkcgbkEEulWxiewOIJJ6cgdvC1V+teRWC72jF/9+gTQZGD9bcZOZ80vUKfv1mtLrqFQ8H6O3b00+WuYVvN/abSXytTW2lr7XXR9gnBgsBah8PbXLXEatwgcbRlLX0zOc4ORyTI+1SOzrJWkhXZVPB4kg2yLbhSXS8OXRimTPlOBaXfsEFEXIS38NmMy2VTK8f/ESJWUy7hTrkuJpUlhi4k/vfH+iHFVGIfKXN4Wr2TWFlB9OWx2UdX+vXwma3DNIk8247oGq1WD/ZyhJl2qBADMtoCYBMD8fe1VZT6rcUuinGUtDxL9XZXJa91z9X6M9iWaVBMdBH4ZoJV8GaEsmSRkFcl/KuB/uu0qnFncyuHUmScTjEJ4J+vU4BZ5ly2roC4nNcTBe7vGfrhdP9BnrJZETHcYJZZjklmI5LaapTxGYIpVGUUayU9nsLQPGPnc1nTsbWTpQJUO2y7er+ZS/0ERl+WN11pLLiOnoIrDdZWtwYMB8Seor7Tc/zaTAwKNHUqfYSOGaUdOSe+wJgbPfDRYYjoUwi2FkJUURzDIlXJ8QbxwzTC66+LXBjqdAbRERKqkEkx1+WTAqZPJyES32OhwQ2AD9ZI3EL4C4BbW5UNyfCX4L5/1EswsYLmg2Ea1ADm02I8kKb4TfhHLP2mDEjz5iQdJVRY2tA9HWtzbEBxSVo6YzEIOBMwZgjfKjYN236PmAyL/oY1ekWGmiE9dRRzzrjztt2DXUnf5UGCJTfSZtonTgRHFYCPJDeBU1+Wmye8XzWTc7Na0nlQ=",
+    "expiration": "2026-11-15T07:25:46.000Z",
     "backend": "GIT_BACKEND_S3"
   },
   "name": "redvive",
   "path": "/home/ubuntu/redvive",
   "port": 3000,
+  "runtime_endpoints": null,
   "secrets": {
     "BUILT_IN_FORGE_API_KEY": "JU4VDV2ASuodZEHbaeeEQu",
     "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",

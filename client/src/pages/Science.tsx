@@ -58,8 +58,8 @@ export default function Science() {
   const { language } = useLanguage();
   useEffect(() => {
     document.title = language === "fi"
-      ? "punavalon tiede — 660 nm & 850 nm | redvive helsinki"
-      : "The Science — Red Light Therapy | Redvive Helsinki";
+      ? "punavalon tiede — 660 nm & 850 nm | redvive"
+      : "The Science — Red Light Therapy | Redvive";
   }, [language]);
 
   const BENEFITS = [

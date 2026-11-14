@@ -56,8 +56,8 @@ export default function Experience() {
   const { language } = useLanguage();
   useEffect(() => {
     document.title = language === "fi"
-      ? "kokemus — yksityinen punavalostudio helsingissä | redvive"
-      : "The Experience — Private Red Light Studio | Redvive Helsinki";
+      ? "kokemus — yksityinen punavalostudio | redvive"
+      : "The Experience — Private Red Light Studio | Redvive";
   }, [language]);
 
   const steps = [

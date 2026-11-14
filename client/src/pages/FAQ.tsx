@@ -95,8 +95,8 @@ export default function FAQ() {
   const { language } = useLanguage();
   useEffect(() => {
     document.title = language === "fi"
-      ? "usein kysyttyä punavalosta | redvive helsinki"
-      : "Frequently Asked — Red Light Therapy FAQ | Redvive Helsinki";
+      ? "usein kysyttyä punavalosta | redvive"
+      : "Frequently Asked — Red Light Therapy FAQ | Redvive";
   }, [language]);
 
   const faqs = [

@@ -3,6 +3,7 @@
 // Max-width 720px centred, DM Sans body, generous spacing
 // Quiet, neutral, trustworthy — Finnish language version
 
+import { useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Link } from "wouter";
@@ -169,6 +170,10 @@ function Table({ headers, rows }: { headers: string[]; rows: string[][] }) {
 /* ── Page ── */
 
 export default function Tietosuojaseloste() {
+  useEffect(() => {
+    document.title = "tietosuojaseloste | redvive";
+  }, []);
+
   return (
     <div style={{ backgroundColor: "#FAF6F4", minHeight: "100vh" }}>
       <Navbar />

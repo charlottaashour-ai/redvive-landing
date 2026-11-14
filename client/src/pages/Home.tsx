@@ -360,15 +360,25 @@ export default function Home() {
   // ── SEO: dynamic title, meta description, hreflang ──
   const { language } = useLanguage();
   useEffect(() => {
-    if (language === "fi") {
-      document.title = "redvive — suomen ensimmäinen automatisoitu punavalostudio | helsinki";
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute("content", "yksityistä punavaloa helsingissä, auki klo 5–24. liity jonotuslistalle ja lukitse perustajahinta 29 €/kk elinikäisesti — vain 99 paikkaa.");
-    } else {
-      document.title = "Redvive — Punavalohoito Helsinki | Red Light Therapy";
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute("content", "Private red light therapy studio in Helsinki, open 5am–midnight. Join the waitlist and lock in the founding member rate of 29€/month for life — only 99 spots.");
-    }
+    const title = language === "fi"
+      ? "redvive — pohjoismaiden ensimmäiset automatisoidut punavalostudiot"
+      : "Redvive — Private Red Light Therapy Studios | The Nordics";
+    const description = language === "fi"
+      ? "Yksityiset, sovelluksella toimivat punavalostudiot avataan Pohjoismaissa. Liity jonotuslistalle ja lukitse perustajajäsenen hinta 39 €/kk elinikäisesti — vain 99 paikkaa."
+      : "Private, app-run red light therapy studios opening across the Nordics, open 5am–midnight. Join the waitlist and lock in the founding member rate of 39€/month for life — only 99 spots.";
+    const socialDescription = language === "fi"
+      ? description
+      : "Full-body red light recovery, opening across the Nordics. Step into the light.";
+    document.title = title;
+    [
+      ['meta[name="description"]', description],
+      ['meta[property="og:title"]', title],
+      ['meta[name="twitter:title"]', title],
+      ['meta[property="og:description"]', socialDescription],
+      ['meta[name="twitter:description"]', socialDescription],
+    ].forEach(([selector, content]) => {
+      document.querySelector(selector)?.setAttribute("content", content);
+    });
     // hreflang tags
     const existing = document.querySelectorAll('link[rel="alternate"][hreflang]');
     existing.forEach(el => el.remove());
@@ -698,6 +708,12 @@ export default function Home() {
                 {t("pricing.period")}
               </span>
             </div>
+            <p
+              className="text-sm md:text-base leading-relaxed max-w-lg mx-auto"
+              style={{ fontFamily: "'DM Sans', sans-serif", color: "rgba(255,249,249,0.55)" }}
+            >
+              {t("pricing.offer")}
+            </p>
           </div>
 
           {/* Serif sub-headline */}
