@@ -10,6 +10,8 @@
 
 The Finnish privacy URL remains `/tietosuoja`, paired with `/privacy`. `/fi/science` and `/fi/science/` redirect with HTTP 301 to `/fi/tiede`. `/fi` redirects with HTTP 301 to `/fi/`.
 
+Generated HTML filenames are not public page URLs. All ten aliases, including `/index.html`, `/fi/index.html` and `/fi/faq.html`, redirect with HTTP 301 to their canonical clean URLs before the app loads. This prevents a file alias from serving a page in raw HTML and then becoming a client-side 404/noindex after hydration. Add the corresponding alias redirect whenever a new page is added.
+
 ## Preservation and no-JavaScript behavior
 
 Prerendering replaces only route-specific SEO fields and the empty root. Existing Consent Mode, Cookiebot, Meta Pixel scripts, font loading and image URLs remain intact. `hydrateRoot` attaches the current app to the prerendered markup. Normal load/reveal animation timing is unchanged.

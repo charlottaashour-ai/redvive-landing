@@ -3,6 +3,16 @@
   "buildCommand": "pnpm build",
   "outputDirectory": "dist/public",
   "redirects": [
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/fi/index.html", "destination": "/fi/", "statusCode": 301 },
+    { "source": "/science.html", "destination": "/science", "statusCode": 301 },
+    { "source": "/fi/tiede.html", "destination": "/fi/tiede", "statusCode": 301 },
+    { "source": "/experience.html", "destination": "/experience", "statusCode": 301 },
+    { "source": "/fi/experience.html", "destination": "/fi/experience", "statusCode": 301 },
+    { "source": "/faq.html", "destination": "/faq", "statusCode": 301 },
+    { "source": "/fi/faq.html", "destination": "/fi/faq", "statusCode": 301 },
+    { "source": "/privacy.html", "destination": "/privacy", "statusCode": 301 },
+    { "source": "/tietosuoja.html", "destination": "/tietosuoja", "statusCode": 301 },
     { "source": "/fi/science", "destination": "/fi/tiede", "statusCode": 301 },
     { "source": "/fi/science/", "destination": "/fi/tiede", "statusCode": 301 },
     { "source": "/fi", "destination": "/fi/", "statusCode": 301 }
