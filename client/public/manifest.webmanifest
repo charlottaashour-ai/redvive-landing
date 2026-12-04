@@ -1,7 +1,7 @@
 {
   "name": "redvive",
   "short_name": "redvive",
-  "description": "full-body red light therapy studios — opening in Helsinki fall 2026.",
+  "description": "full-body red light studios — opening in Helsinki fall 2026.",
   "icons": [
     { "src": "/favicon-32.png", "sizes": "32x32", "type": "image/png" },
     { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }

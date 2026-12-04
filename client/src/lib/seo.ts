@@ -20,13 +20,13 @@ export const SEO_PAGES: PageSeo[] = [
   {
     path: home.en, language: "en", pair: home,
     title: "Redvive — Private Red Light Therapy Studios | The Nordics",
-    description: "Private, app-run red light therapy studios opening across the Nordics, open 5am–midnight. Join the waitlist and lock in the founding member rate of 39€/month for life — only 99 spots.",
+    description: "Private, app-run red light therapy studios opening across the Nordics, open 5am–11pm. Join the waitlist and lock in the founding member rate of 39€/month for life — only 99 spots.",
     socialDescription: "Full-body red light recovery, opening across the Nordics. Step into the light.",
   },
   {
     path: home.fi, language: "fi", pair: home,
-    title: "redvive — pohjoismaiden ensimmäiset automatisoidut punavalostudiot",
-    description: "Yksityiset, sovelluksella toimivat punavalostudiot avataan Pohjoismaissa. Liity jonotuslistalle ja lukitse perustajajäsenen hinta 39 €/kk elinikäisesti — vain 99 paikkaa.",
+    title: "Punavalostudiot — yksityinen punavaloterapia | Redvive",
+    description: "Yksityiset, sovelluksella toimivat punavalostudiot avataan Helsinkiin. Koko kehon punavaloterapia, avoinna klo 5–23. Liity jonotuslistalle ja lukitse perustajajäsenen hinta 39 €/kk elinikäisesti — vain 99 paikkaa.",
   },
   {
     path: science.en, language: "en", pair: science,
