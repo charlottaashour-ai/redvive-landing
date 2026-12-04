@@ -320,10 +320,10 @@ export default function Privacy() {
           <Table
             headers={["Service provider", "Purpose", "Location"]}
             rows={[
-              ["Flodesk Inc.", "Email marketing", "USA — covered under EU-US Data Privacy Framework"],
-              ["Vercel Inc.", "Website hosting", "USA — covered under EU-US Data Privacy Framework"],
-              ["Google LLC (Workspace + Analytics)", "Email infrastructure + analytics", "USA — Standard Contractual Clauses"],
-              ["Meta Platforms Ireland Ltd.", "Conversion tracking (only with consent)", "EU/USA — Standard Contractual Clauses"],
+              ["Flodesk Inc.", "Email marketing", "USA: covered under EU-US Data Privacy Framework"],
+              ["Vercel Inc.", "Website hosting", "USA: covered under EU-US Data Privacy Framework"],
+              ["Google LLC (Workspace + Analytics)", "Email infrastructure + analytics", "USA: Standard Contractual Clauses"],
+              ["Meta Platforms Ireland Ltd.", "Conversion tracking (only with consent)", "EU/USA: Standard Contractual Clauses"],
               ["Cookiebot / Iubenda", "Consent management", "EU"],
             ]}
           />
@@ -369,11 +369,11 @@ export default function Privacy() {
             <><strong>Erase</strong> your data ("right to be forgotten")</>,
             <><strong>Restrict</strong> processing</>,
             <><strong>Object</strong> to processing based on legitimate interest</>,
-            <><strong>Data portability</strong> — receive your data in a machine-readable format</>,
+            <><strong>Data portability</strong>: receive your data in a machine-readable format</>,
             <><strong>Withdraw consent</strong> at any time</>,
             <>
               <strong>Lodge a complaint</strong> with the Finnish Data Protection Ombudsman
-              (Tietosuojavaltuutettu) — <ExternalLink href="https://www.tietosuoja.fi" label="tietosuoja.fi" />
+              (Tietosuojavaltuutettu): <ExternalLink href="https://www.tietosuoja.fi" label="tietosuoja.fi" />
             </>,
           ]} />
           <P>
@@ -391,9 +391,9 @@ export default function Privacy() {
           </P>
           <P>Categories:</P>
           <UL items={[
-            <><strong>Necessary</strong> — site function (always on, no consent required)</>,
-            <><strong>Analytics</strong> — Google Analytics, anonymised IP (consent required)</>,
-            <><strong>Marketing</strong> — Meta Pixel, conversion tracking (consent required)</>,
+            <><strong>Necessary</strong>: site function (always on, no consent required)</>,
+            <><strong>Analytics</strong>: Google Analytics, anonymised IP (consent required)</>,
+            <><strong>Marketing</strong>: Meta Pixel, conversion tracking (consent required)</>,
           ]} />
           <P>Without consent, only necessary cookies are loaded.</P>
 

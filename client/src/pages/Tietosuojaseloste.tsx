@@ -322,10 +322,10 @@ export default function Tietosuojaseloste() {
           <Table
             headers={["Palveluntarjoaja", "Tarkoitus", "Sijainti"]}
             rows={[
-              ["Flodesk Inc.", "Sähköpostimarkkinointi", "USA — EU-USA Data Privacy Framework"],
-              ["Vercel Inc.", "Verkkosivuston hosting", "USA — EU-USA Data Privacy Framework"],
-              ["Google LLC (Workspace + Analytics)", "Sähköposti-infrastruktuuri + analytiikka", "USA — Standard Contractual Clauses"],
-              ["Meta Platforms Ireland Ltd.", "Konversiotracking (vain suostumuksella)", "EU/USA — Standard Contractual Clauses"],
+              ["Flodesk Inc.", "Sähköpostimarkkinointi", "USA: EU-USA Data Privacy Framework"],
+              ["Vercel Inc.", "Verkkosivuston hosting", "USA: EU-USA Data Privacy Framework"],
+              ["Google LLC (Workspace + Analytics)", "Sähköposti-infrastruktuuri + analytiikka", "USA: Standard Contractual Clauses"],
+              ["Meta Platforms Ireland Ltd.", "Konversiotracking (vain suostumuksella)", "EU/USA: Standard Contractual Clauses"],
               ["Cookiebot / Iubenda", "Suostumuksenhallinta", "EU"],
             ]}
           />
@@ -371,10 +371,10 @@ export default function Tietosuojaseloste() {
             <><strong>Poistaa</strong> tietosi ("oikeus tulla unohdetuksi")</>,
             <><strong>Rajoittaa</strong> käsittelyä</>,
             <><strong>Vastustaa</strong> oikeutettuun etuun perustuvaa käsittelyä</>,
-            <><strong>Tietojen siirrettävyys</strong> — saada tietosi koneellisesti luettavassa muodossa</>,
+            <><strong>Tietojen siirrettävyys</strong>: saada tietosi koneellisesti luettavassa muodossa</>,
             <><strong>Perua suostumus</strong> milloin tahansa</>,
             <>
-              <strong>Tehdä valitus</strong> tietosuojavaltuutetulle —{" "}
+              <strong>Tehdä valitus</strong> tietosuojavaltuutetulle:{" "}
               <ExternalLink href="https://www.tietosuoja.fi" label="tietosuoja.fi" />
             </>,
           ]} />
@@ -393,9 +393,9 @@ export default function Tietosuojaseloste() {
           </P>
           <P>Kategoriat:</P>
           <UL items={[
-            <><strong>Välttämättömät</strong> — sivuston toiminta (aina päällä, ei suostumusta tarvita)</>,
-            <><strong>Analytiikka</strong> — Google Analytics, anonymisoitu IP (suostumus vaaditaan)</>,
-            <><strong>Markkinointi</strong> — Meta Pixel, konversiotracking (suostumus vaaditaan)</>,
+            <><strong>Välttämättömät</strong>: sivuston toiminta (aina päällä, ei suostumusta tarvita)</>,
+            <><strong>Analytiikka</strong>: Google Analytics, anonymisoitu IP (suostumus vaaditaan)</>,
+            <><strong>Markkinointi</strong>: Meta Pixel, konversiotracking (suostumus vaaditaan)</>,
           ]} />
           <P>Ilman suostumusta ladataan vain välttämättömät evästeet.</P>
 

@@ -484,23 +484,6 @@ export default function Home() {
               );
             })()}
 
-            {/* Hero subtitle — offer-led */}
-            <motion.div data-hero-motion="true" variants={heroItem}>
-              <p
-                className="text-sm md:text-base leading-relaxed mb-4"
-                style={{ color: "rgba(255,255,255,0.55)", fontFamily: "'DM Sans', sans-serif", maxWidth: "420px" }}
-              >
-                {t("home.hero.sub")}
-              </p>
-              {t("home.hero.offer") && (
-                <p
-                  className="text-sm md:text-base leading-relaxed mt-2"
-                  style={{ color: "rgba(255,255,255,0.75)", fontFamily: "'DM Sans', sans-serif", fontWeight: 600, maxWidth: "420px" }}
-                >
-                  {t("home.hero.offer")}
-                </p>
-              )}
-            </motion.div>
             {/* Waitlist CTA — opens the shared centered form banner */}
             <motion.div data-hero-motion="true" variants={heroItem} className="mt-8">
               <button className="btn-primary" onClick={openWaitlistModal("hero")}>{language === "fi" ? t("home.hero.cta") : t("form.submit")}</button>
@@ -594,7 +577,7 @@ export default function Home() {
             <div className="w-full flex justify-center md:hidden reveal">
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/96599177/JqwAwUnbRJPvfQwDrcMJaa/app-mockup-transparent_c5fab88c.png"
-                alt="redvive app — book a session screen"
+                alt="redvive app: book a session screen"
                 width="320"
                 height="420"
                 loading="lazy"
@@ -630,7 +613,7 @@ export default function Home() {
             <div className="hidden md:flex flex-1 justify-center md:justify-end reveal">
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/96599177/JqwAwUnbRJPvfQwDrcMJaa/app-mockup-transparent_c5fab88c.png"
-                alt="redvive app — book a session screen"
+                alt="redvive app: book a session screen"
                 width="420"
                 height="560"
                 loading="lazy"
