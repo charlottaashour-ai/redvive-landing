@@ -1,28 +1,10 @@
 import { useLanguage } from "@/contexts/LanguageContext";
-import { useLocation } from "wouter";
-
-const pairedRoutes: Record<string, { en: string; fi: string }> = {
-  "/": { en: "/", fi: "/fi/" },
-  "/fi": { en: "/", fi: "/fi/" },
-  "/fi/": { en: "/", fi: "/fi/" },
-  "/science": { en: "/science", fi: "/fi/tiede" },
-  "/fi/tiede": { en: "/science", fi: "/fi/tiede" },
-  "/experience": { en: "/experience", fi: "/fi/experience" },
-  "/fi/experience": { en: "/experience", fi: "/fi/experience" },
-  "/faq": { en: "/faq", fi: "/fi/faq" },
-  "/fi/faq": { en: "/faq", fi: "/fi/faq" },
-  "/privacy": { en: "/privacy", fi: "/tietosuoja" },
-  "/tietosuoja": { en: "/privacy", fi: "/tietosuoja" },
-};
 
 export function LanguageToggle({ className = "" }: { className?: string }) {
   const { language, setLanguage } = useLanguage();
-  const [location, navigate] = useLocation();
 
   const switchLanguage = (target: "en" | "fi") => {
-    const pair = pairedRoutes[location] ?? pairedRoutes["/"];
     setLanguage(target);
-    navigate(pair[target]);
   };
 
   return (

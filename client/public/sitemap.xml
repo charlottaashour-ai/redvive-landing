@@ -1,48 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://redvivestudios.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/" />
   </url>
   <url>
     <loc>https://redvivestudios.com/fi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/" />
   </url>
   <url>
     <loc>https://redvivestudios.com/science</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/science"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/science"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/science" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/tiede" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/science" />
   </url>
   <url>
     <loc>https://redvivestudios.com/fi/tiede</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/science"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/tiede"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/science" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/tiede" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/science" />
   </url>
   <url>
     <loc>https://redvivestudios.com/experience</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/experience"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/experience"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/experience" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/experience" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/experience" />
   </url>
   <url>
     <loc>https://redvivestudios.com/fi/experience</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/experience"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/experience"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/experience" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/experience" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/experience" />
   </url>
   <url>
     <loc>https://redvivestudios.com/faq</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/faq"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/faq" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/faq" />
   </url>
   <url>
     <loc>https://redvivestudios.com/fi/faq</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/faq"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/faq" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/fi/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/faq" />
   </url>
-  <url><loc>https://redvivestudios.com/privacy</loc></url>
-  <url><loc>https://redvivestudios.com/tietosuoja</loc></url>
+  <url>
+    <loc>https://redvivestudios.com/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/tietosuoja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/privacy" />
+  </url>
+  <url>
+    <loc>https://redvivestudios.com/tietosuoja</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redvivestudios.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://redvivestudios.com/tietosuoja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redvivestudios.com/privacy" />
+  </url>
 </urlset>

@@ -357,44 +357,7 @@ export default function Home() {
   useReveal();
   const t = useTranslation();
 
-  // ── SEO: dynamic title, meta description, hreflang ──
   const { language } = useLanguage();
-  useEffect(() => {
-    const title = language === "fi"
-      ? "redvive — pohjoismaiden ensimmäiset automatisoidut punavalostudiot"
-      : "Redvive — Private Red Light Therapy Studios | The Nordics";
-    const description = language === "fi"
-      ? "Yksityiset, sovelluksella toimivat punavalostudiot avataan Pohjoismaissa. Liity jonotuslistalle ja lukitse perustajajäsenen hinta 39 €/kk elinikäisesti — vain 99 paikkaa."
-      : "Private, app-run red light therapy studios opening across the Nordics, open 5am–midnight. Join the waitlist and lock in the founding member rate of 39€/month for life — only 99 spots.";
-    const socialDescription = language === "fi"
-      ? description
-      : "Full-body red light recovery, opening across the Nordics. Step into the light.";
-    document.title = title;
-    [
-      ['meta[name="description"]', description],
-      ['meta[property="og:title"]', title],
-      ['meta[name="twitter:title"]', title],
-      ['meta[property="og:description"]', socialDescription],
-      ['meta[name="twitter:description"]', socialDescription],
-    ].forEach(([selector, content]) => {
-      document.querySelector(selector)?.setAttribute("content", content);
-    });
-    // hreflang tags
-    const existing = document.querySelectorAll('link[rel="alternate"][hreflang]');
-    existing.forEach(el => el.remove());
-    const hreflangs = [
-      { hreflang: "en", href: "https://redvivestudios.com/" },
-      { hreflang: "fi", href: "https://redvivestudios.com/fi/" },
-      { hreflang: "x-default", href: "https://redvivestudios.com/" },
-    ];
-    hreflangs.forEach(({ hreflang, href }) => {
-      const link = document.createElement("link");
-      link.rel = "alternate";
-      link.hreflang = hreflang;
-      link.href = href;
-      document.head.appendChild(link);
-    });
-  }, [language]);
 
   const howBeats = [
     { title: t("hiw.step1.title"), body: t("hiw.step1.body") },
@@ -419,7 +382,7 @@ export default function Home() {
     <div className="min-h-screen" style={{ backgroundColor: "#FFF9F9" }}>
       {/* ── PAGE LOAD FADE: dark → transparent ── */}
       <motion.div
-        className="fixed inset-0 z-[9999] pointer-events-none"
+        className="page-load-fade fixed inset-0 z-[9999] pointer-events-none"
         style={{ backgroundColor: "#0A0303" }}
         initial={{ opacity: 1 }}
         animate={{ opacity: 0 }}
@@ -474,7 +437,7 @@ export default function Home() {
           <div className="max-w-xl">
             {/* Eyebrow */}
             <motion.p
-              variants={heroItem}
+              data-hero-motion="true" variants={heroItem}
               className="text-[0.65rem] font-semibold tracking-[0.22em] uppercase mb-6"
               style={{ color: "rgba(255,255,255,0.60)", fontFamily: "'DM Sans', sans-serif" }}
             >
@@ -489,7 +452,7 @@ export default function Home() {
               const pre1 = lastSpace1 >= 0 ? line1.slice(0, lastSpace1 + 1) : "";
               const last1 = lastSpace1 >= 0 ? line1.slice(lastSpace1 + 1) : line1;
               return (
-                <motion.div variants={heroItem}>
+                <motion.div data-hero-motion="true" variants={heroItem}>
                   <h1 className="mb-6">
                     {/* Line 1 — DM Sans bold */}
                     <span
@@ -522,7 +485,7 @@ export default function Home() {
             })()}
 
             {/* Hero subtitle — offer-led */}
-            <motion.div variants={heroItem}>
+            <motion.div data-hero-motion="true" variants={heroItem}>
               <p
                 className="text-sm md:text-base leading-relaxed mb-4"
                 style={{ color: "rgba(255,255,255,0.55)", fontFamily: "'DM Sans', sans-serif", maxWidth: "420px" }}
@@ -539,7 +502,7 @@ export default function Home() {
               )}
             </motion.div>
             {/* Waitlist CTA — opens the shared centered form banner */}
-            <motion.div variants={heroItem} className="mt-8">
+            <motion.div data-hero-motion="true" variants={heroItem} className="mt-8">
               <button className="btn-primary" onClick={openWaitlistModal("hero")}>{language === "fi" ? t("home.hero.cta") : t("form.submit")}</button>
             </motion.div>
           </div>

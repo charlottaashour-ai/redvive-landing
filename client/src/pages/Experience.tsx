@@ -54,11 +54,6 @@ export default function Experience() {
   useReveal();
   const t = useTranslation();
   const { language } = useLanguage();
-  useEffect(() => {
-    document.title = language === "fi"
-      ? "kokemus — yksityinen punavalostudio | redvive"
-      : "The Experience — Private Red Light Studio | Redvive";
-  }, [language]);
 
   const steps = [
     {
@@ -99,7 +94,7 @@ export default function Experience() {
     <div className="min-h-screen" style={{ backgroundColor: "#FFF9F9" }}>
       {/* ── PAGE LOAD FADE: dark → transparent ── */}
       <motion.div
-        className="fixed inset-0 z-[9999] pointer-events-none"
+        className="page-load-fade fixed inset-0 z-[9999] pointer-events-none"
         style={{ backgroundColor: "#0A0303" }}
         initial={{ opacity: 1 }}
         animate={{ opacity: 0 }}
@@ -139,13 +134,13 @@ export default function Experience() {
         >
           <div className="max-w-2xl">
             <motion.span
-              variants={heroItem}
+              data-hero-motion="true" variants={heroItem}
               className="text-[0.65rem] font-semibold tracking-[0.22em] uppercase mb-6 block"
               style={{ color: "rgba(213,62,15,0.85)", fontFamily: "'DM Sans', sans-serif" }}
             >
               {t("exp.eyebrow")}
             </motion.span>
-            <motion.div variants={heroItem}>
+            <motion.div data-hero-motion="true" variants={heroItem}>
               <h1 className="text-5xl md:text-7xl leading-[0.95]" style={{ letterSpacing: "-0.03em" }}>
                 <span className="block font-bold text-white" style={{ fontFamily: "'DM Sans', sans-serif" }}>
                   {t("exp.hero1")}

@@ -1,42 +1,30 @@
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useContext, useEffect } from "react";
+import { useLocation } from "wouter";
+import { getPageSeo, pageLanguage, type PageLanguage } from "@/lib/seo";
 
-type Language = "en" | "fi";
-
+type Language = PageLanguage;
 interface LanguageContextValue {
   language: Language;
   setLanguage: (lang: Language) => void;
 }
-
 const LanguageContext = createContext<LanguageContextValue>({
   language: "en",
   setLanguage: () => {},
 });
 
-function detectInitialLanguage(): Language {
-  // Public URLs define the language; stored browser state must never override a URL.
-  if (typeof window !== "undefined") return window.location.pathname.startsWith("/fi") ? "fi" : "en";
-  return "en";
-}
-
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguageState] = useState<Language>(detectInitialLanguage);
-
-  // Persist to localStorage
+  const [location, navigate] = useLocation();
+  // Wouter's ssrPath and the browser URL use exactly the same locale source.
+  // This also covers /tietosuoja and back/forward navigation without a language flash.
+  const language = pageLanguage(location);
   useEffect(() => {
-    try {
-      localStorage.setItem("redvive_lang", language);
-    } catch {}
-  }, [language]);
-
-  // Set html lang attribute
-  useEffect(() => {
+    try { localStorage.setItem("redvive_lang", language); } catch {}
     document.documentElement.lang = language;
   }, [language]);
-
   const setLanguage = (lang: Language) => {
-    setLanguageState(lang);
+    const pair = getPageSeo(location)?.pair ?? { en: "/", fi: "/fi/" };
+    navigate(pair[lang]);
   };
-
   return (
     <LanguageContext.Provider value={{ language, setLanguage }}>
       {children}
