@@ -13,7 +13,7 @@ export const translations: Record<string, Record<string, string>> = {
     // ── NAV ──
     "nav.science": "the science",
     "nav.experience": "the experience",
-    "nav.faq": "frequently asked",
+    "nav.faq": "faq",
     "nav.reserve": "join the waitlist",
     "nav.footer_tagline": "we're testing our first studio right now — the doors open across the Nordics when the testing says we're ready. join the waitlist.",
     "nav.navigate": "navigate",

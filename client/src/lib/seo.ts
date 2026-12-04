@@ -30,32 +30,32 @@ export const SEO_PAGES: PageSeo[] = [
   },
   {
     path: science.en, language: "en", pair: science,
-    title: "The Science — Red Light Therapy | Redvive",
+    title: "The science | redvive",
     description: "How 660 nm red light and 850 nm near-infrared light work. Explore photobiomodulation, peer-reviewed studies and the evidence behind red light therapy.",
   },
   {
     path: science.fi, language: "fi", pair: science,
-    title: "punavalon tiede — 660 nm & 850 nm | redvive",
+    title: "tiede | redvive",
     description: "Miten 660 nm:n punavalo ja 850 nm:n lähi-infrapunavalo toimivat? Tutustu fotobiomodulaatioon, vertaisarvioituihin tutkimuksiin ja punavalon vaikutuksiin.",
   },
   {
     path: experience.en, language: "en", pair: experience,
-    title: "The Experience — Private Red Light Studio | Redvive",
+    title: "The experience | redvive",
     description: "A private red light session in 10 minutes. See how app booking, studio access and full-body 660 nm and 850 nm light work at redvive.",
   },
   {
     path: experience.fi, language: "fi", pair: experience,
-    title: "kokemus — yksityinen punavalostudio | redvive",
+    title: "kokemus | redvive",
     description: "Yksityinen punavalohetki 10 minuutissa. Näin varaat sovelluksella, pääset studioon ja käytät koko kehon 660 nm:n ja 850 nm:n valoa redvivessä.",
   },
   {
     path: faq.en, language: "en", pair: faq,
-    title: "Frequently Asked — Red Light Therapy FAQ | Redvive",
+    title: "FAQ | redvive",
     description: "Answers about red light therapy at redvive: 10-minute sessions, safety, app access and membership. Founding rate €39/month; standard rate €59/month.",
   },
   {
     path: faq.fi, language: "fi", pair: faq,
-    title: "usein kysyttyä punavalosta | redvive",
+    title: "usein kysyttyä | redvive",
     description: "Vastaukset redviven punavaloa koskeviin kysymyksiin: 10 minuutin käynnit, turvallisuus, sovellus ja jäsenyys. Perustajajäsenyys 39 €/kk, normaalihinta 59 €/kk.",
   },
   {
