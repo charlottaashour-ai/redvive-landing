@@ -64,7 +64,7 @@ export default function WaitlistModal() {
               <em style={{ fontFamily: "'Lora', serif", fontWeight: 400, fontStyle: "normal" }}>{t("cta.headline2")}</em>
             </DialogTitle>
             <DialogDescription className="mt-4 max-w-md text-sm leading-relaxed text-white/55">
-              {t("cta.body")}
+              {t("form.intro")}
             </DialogDescription>
           </motion.div>
           <motion.div variants={item}>

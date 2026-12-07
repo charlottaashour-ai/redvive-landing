@@ -20,13 +20,13 @@ export const SEO_PAGES: PageSeo[] = [
   {
     path: home.en, language: "en", pair: home,
     title: "Redvive — Private Red Light Therapy Studios | The Nordics",
-    description: "Private, app-run red light therapy studios opening across the Nordics, open 5am–11pm. Join the waitlist and lock in the founding member rate of 39€/month for life — only 99 spots.",
+    description: "Private red light studios in Helsinki. Your room, your time. Membership €89/month, drop-in €20. Join the waitlist.",
     socialDescription: "Full-body red light recovery, opening across the Nordics. Step into the light.",
   },
   {
     path: home.fi, language: "fi", pair: home,
     title: "Punavalostudiot — yksityinen punavaloterapia | Redvive",
-    description: "Yksityiset, sovelluksella toimivat punavalostudiot avataan Helsinkiin. Koko kehon punavaloterapia, avoinna klo 5–23. Liity jonotuslistalle ja lukitse perustajajäsenen hinta 39 €/kk elinikäisesti — vain 99 paikkaa.",
+    description: "yksityistä punavaloa helsingissä. oma huone, oma aika. jäsenyys 89 €/kk, kertakäynti 20 €. liity jonotuslistalle.",
   },
   {
     path: science.en, language: "en", pair: science,
@@ -51,12 +51,12 @@ export const SEO_PAGES: PageSeo[] = [
   {
     path: faq.en, language: "en", pair: faq,
     title: "FAQ | redvive",
-    description: "Answers about red light therapy at redvive: 10-minute sessions, safety, app access and membership. Founding rate €39/month; standard rate €59/month.",
+    description: "Answers about red light therapy at redvive: 10-minute sessions, safety, app access and membership. Membership €89/month, drop-in €20. Five-visit card €80.",
   },
   {
     path: faq.fi, language: "fi", pair: faq,
     title: "usein kysyttyä | redvive",
-    description: "Vastaukset redviven punavaloa koskeviin kysymyksiin: 10 minuutin käynnit, turvallisuus, sovellus ja jäsenyys. Perustajajäsenyys 39 €/kk, normaalihinta 59 €/kk.",
+    description: "Vastaukset redviven punavaloa koskeviin kysymyksiin: 10 minuutin käynnit, turvallisuus, sovellus ja jäsenyys. Jäsenyys 89 €/kk, kertakäynti 20 €. Viiden käynnin kortti 80 €.",
   },
   {
     path: privacy.en, language: "en", pair: privacy,

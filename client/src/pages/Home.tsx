@@ -629,7 +629,7 @@ export default function Home() {
       {/* ── FEATHERED TRANSITION: rose-white → deep dark ── */}
       <div style={{ height: "220px", background: "linear-gradient(to bottom, #FFF9F9 0%, #D4B8B4 25%, #8B5E56 50%, #3D1A14 80%, #1A1008 100%)" }} />
 
-      {/* ── FOUNDING MEMBER PRICING ── */}
+      {/* ── MEMBERSHIP PRICING ── */}
       <section className="py-24 md:py-36" style={{ backgroundColor: "#1A1008" }}>
         <div className="container">
 
@@ -662,32 +662,12 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Serif sub-headline */}
-          <div className="reveal text-center mb-6">
-            <p
-              className="text-2xl sm:text-3xl md:text-4xl"
-              style={{ fontFamily: "'Lora', serif", fontWeight: 400, color: "#FFF9F9" }}
-            >
-              {t("pricing.locked")}
-            </p>
-          </div>
-
-          {/* Body copy */}
-          <div className="reveal text-center mb-16">
-            <p
-              className="text-sm md:text-base leading-relaxed max-w-lg mx-auto"
-              style={{ fontFamily: "'DM Sans', sans-serif", color: "rgba(255,249,249,0.55)" }}
-            >
-              {t("pricing.body")}
-            </p>
-          </div>
-
           {/* Thin rule */}
           <div className="reveal max-w-2xl mx-auto mb-16">
             <div className="h-px w-full" style={{ backgroundColor: "rgba(255,249,249,0.10)" }} />
           </div>
 
-          {/* Two value facts */}
+          {/* Three value facts */}
           <div className="reveal grid grid-cols-1 sm:grid-cols-3 gap-px max-w-2xl mx-auto" style={{ backgroundColor: "rgba(255,249,249,0.08)" }}>
             {[
               { stat: t("pricing.stat1_num"), label: t("pricing.stat1_label"), body: "" },
@@ -716,6 +696,16 @@ export default function Home() {
                 <span className="brand-rule mx-auto mt-4" />
               </div>
             ))}
+          </div>
+
+          {/* Drop-in and five-visit options */}
+          <div className="reveal text-center mt-8 space-y-1">
+            <p className="text-xs" style={{ color: "rgba(255,249,249,0.25)", fontFamily: "'DM Sans', sans-serif" }}>
+              {t("pricing.dropin")}
+            </p>
+            <p className="text-xs" style={{ color: "rgba(255,249,249,0.25)", fontFamily: "'DM Sans', sans-serif" }}>
+              {t("pricing.card")}
+            </p>
           </div>
 
           {/* Footnote */}
