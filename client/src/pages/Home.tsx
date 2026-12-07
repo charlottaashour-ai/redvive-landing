@@ -708,13 +708,6 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Footnote */}
-          <div className="reveal text-center mt-8">
-            <p className="text-xs" style={{ color: "rgba(255,249,249,0.25)", fontFamily: "'DM Sans', sans-serif" }}>
-              {t("pricing.footnote")}
-            </p>
-          </div>
-
         </div>
       </section>
 

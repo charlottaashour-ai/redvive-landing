@@ -69,7 +69,6 @@ export const translations: Record<string, Record<string, string>> = {
     "pricing.stat2_label": "PER VISIT, AT TWO AND A HALF TIMES A WEEK.",
     "pricing.stat3_num": "20",
     "pricing.stat3_label": "VISITS A MONTH. FIVE A WEEK IF YOU WANT.",
-    "pricing.footnote": "founding places are reserved for waitlist members who joined before opening. new memberships at the opening rate.",
     "pricing.dropin": "drop-in €20, no membership needed.",
     "pricing.card": "five-visit card €80, valid three months.",
 
@@ -336,7 +335,6 @@ export const translations: Record<string, Record<string, string>> = {
     "pricing.stat2_label": "PER KÄYNTI, KUN KÄYT KAKSI JA PUOLI KERTAA VIIKOSSA.",
     "pricing.stat3_num": "20",
     "pricing.stat3_label": "KÄYNTIÄ KUUKAUDESSA. VIISI VIIKOSSA, JOS HALUAT.",
-    "pricing.footnote": "perustajapaikat on varattu jonotuslistan jäsenille, jotka liittyivät ennen avajaisia. uudet jäsenyydet avajaishintaan.",
     "pricing.dropin": "kertakäynti 20 €, ilman jäsenyyttä.",
     "pricing.card": "viiden käynnin kortti 80 €, voimassa kolme kuukautta.",
     // ── HOME — Carousel (What Light Does) ──
