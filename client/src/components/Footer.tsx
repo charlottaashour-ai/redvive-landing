@@ -10,6 +10,29 @@ import { useTranslation } from "@/lib/translations";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { openWaitlistModal } from "@/lib/scrollToWaitlist";
 
+/*!
+ * Instagram and TikTok SVG paths: Tabler Icons, https://github.com/tabler/tabler-icons
+ * MIT License — Copyright (c) 2020-2026 Paweł Kuna
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
 const LOGO_WHITE =
   "https://d2xsxph8kpxj0f.cloudfront.net/96599177/JqwAwUnbRJPvfQwDrcMJaa/redvive-logo-white_320ba7bd.png";
 
@@ -116,32 +139,63 @@ export default function Footer() {
               {t("footer.copyright")}
             </p>
           </div>
-          <div className="flex gap-6 flex-wrap">
-            <Link href={t("footer.privacy_path")}>
-              <span
-                className="text-xs cursor-pointer transition-colors hover:text-white/50"
-                style={{ color: "rgba(255,249,249,0.2)", fontFamily: "'DM Sans', sans-serif" }}
-              >
-                {t("footer.privacy")}
-              </span>
+          <div className="flex items-center gap-4 shrink-0 self-start md:self-auto">
+            <Link
+              href={t("footer.privacy_path")}
+              className="inline-flex min-h-11 items-center text-xs text-[#FFF9F9]/55 transition-colors duration-200 hover:text-[#FFF9F9] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D53E0F]"
+              style={{ fontFamily: "'DM Sans', sans-serif" }}
+            >
+              {t("footer.privacy")}
             </Link>
             <a
               href="https://www.instagram.com/redvivestudios"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs transition-colors hover:text-white/50"
-              style={{ color: "rgba(255,249,249,0.2)", fontFamily: "'DM Sans', sans-serif" }}
+              aria-label="Instagram"
+              title="Instagram"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center text-[#FFF9F9]/80 transition-colors duration-200 hover:text-[#D53E0F] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D53E0F]"
             >
-              Instagram
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" />
+                <path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" />
+                <path d="M17 7v.01" />
+              </svg>
             </a>
             <a
               href="https://www.tiktok.com/@redvivestudios"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs transition-colors hover:text-white/50"
-              style={{ color: "rgba(255,249,249,0.2)", fontFamily: "'DM Sans', sans-serif" }}
+              aria-label="TikTok"
+              title="TikTok"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center text-[#FFF9F9]/80 transition-colors duration-200 hover:text-[#D53E0F] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D53E0F]"
             >
-              TikTok
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917" />
+              </svg>
             </a>
           </div>
         </div>
