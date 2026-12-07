@@ -126,7 +126,7 @@ export default function Footer() {
               </span>
             </Link>
             <a
-              href="https://www.instagram.com/redlighthelsinki"
+              href="https://www.instagram.com/redvivestudios"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs transition-colors hover:text-white/50"
@@ -135,7 +135,7 @@ export default function Footer() {
               Instagram
             </a>
             <a
-              href="https://www.tiktok.com/@redlighthelsinki"
+              href="https://www.tiktok.com/@redvivestudios"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs transition-colors hover:text-white/50"
